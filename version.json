@@ -1,8 +1,8 @@
 {
-  "latest": 4,
+  "latest": 5,
   "latestName": "1.0.1",
-  "minimum": 4,
+  "minimum": 5,
   "apk": "https://plif-stats.plif-stats.workers.dev/tvapk/1.0.1?u=1",
-  "sha256": "f2822102eebb349cbadf3c326f03c131abe9d37a456a55407135547ddf2e8d68",
-  "notes": "Plif para TV 1.0.1: nuevo «Mensajes de Plif» en el menú para ver de nuevo los avisos; cada cuenta tiene sus propias búsquedas; si Google cerró la sesión de tu cuenta, ahora te avisa y te deja volver a iniciar sesión; «Cerrar sesión» ya no cierra la app; después de iniciar sesión tu cuenta aparece enseguida."
+  "sha256": "df05fe756356207cd402f3ef99a2d43baad0fcf77d0ccf4694bbcb875056b355",
+  "notes": "Plif para TV 1.0.1: nuevo «Mensajes de Plif» en el menú para ver de nuevo los avisos; cada cuenta tiene sus propias búsquedas; si Google cerró la sesión de tu cuenta, ahora te avisa y te deja volver a iniciar sesión; «Cerrar sesión» ya no cierra la app; después de iniciar sesión tu cuenta aparece enseguida; y la barra «Buscar» vuelve a estar arriba en los resultados para buscar otra cosa."
 }
