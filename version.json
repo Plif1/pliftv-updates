@@ -1,7 +1,7 @@
 {
   "latest": 3,
   "latestName": "1.0.1",
-  "minimum": 1,
+  "minimum": 3,
   "apk": "https://plif-stats.plif-stats.workers.dev/tvapk/1.0.1?u=1",
   "sha256": "fa5bfb4058ea9f6e3a666423177aa8e71dcf0433d1d4a0872d7f396ab600730c",
   "notes": "Plif para TV 1.0.1: si Google cerró la sesión de tu cuenta, ahora te avisa y te deja volver a iniciar sesión; «Cerrar sesión» ya no cierra la app; después de iniciar sesión tu cuenta aparece enseguida; y si se corta internet te dice que pruebes de nuevo en vez de pedir iniciar sesión."
