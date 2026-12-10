@@ -1,0 +1,8 @@
+{
+  "latest": 2,
+  "latestName": "1.0.0",
+  "minimum": 1,
+  "apk": "https://plif-stats.plif-stats.workers.dev/tvapk/1.0.0?u=1",
+  "sha256": "05bc50c45c475d92635d5e821cd4f97670c301817a667991cc989b6671ab2e4b",
+  "notes": "Plif para TV 1.0.0: mensajes de Plif, perfil Invitado para mirar sin cuenta, más videos debajo del video, Shorts y videos con la misma forma de usar el control (OK muestra la información, OK de nuevo pausa), la barra de tiempo salta sola al soltarla y la pantalla de errores envía el reporte directo a Plif."
+}
