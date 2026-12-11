@@ -1,8 +1,8 @@
 {
-  "latest": 5,
-  "latestName": "1.0.1",
-  "minimum": 5,
-  "apk": "https://plif-stats.plif-stats.workers.dev/tvapk/1.0.1?u=1",
-  "sha256": "df05fe756356207cd402f3ef99a2d43baad0fcf77d0ccf4694bbcb875056b355",
-  "notes": "Plif para TV 1.0.1: nuevo «Mensajes de Plif» en el menú para ver de nuevo los avisos; cada cuenta tiene sus propias búsquedas; si Google cerró la sesión de tu cuenta, ahora te avisa y te deja volver a iniciar sesión; «Cerrar sesión» ya no cierra la app; después de iniciar sesión tu cuenta aparece enseguida; y la barra «Buscar» vuelve a estar arriba en los resultados para buscar otra cosa."
+  "latest": 6,
+  "latestName": "1.0.2",
+  "minimum": 6,
+  "apk": "https://plif-stats.plif-stats.workers.dev/tvapk/1.0.2?u=1",
+  "sha256": "8a7efc4b5352ceda5be2ad715c3273e47a90c740a9b57c689ec506fba5ea17ca",
+  "notes": "Plif para TV 1.0.2: nuevo reproductor como el de la TV (controles abajo, comentarios, descripción y ajustes al costado); Shorts que arrancan solos y pasan con la flecha hacia abajo; el menú se abre por encima y ya no se roba el foco; volvés a la tarjeta donde estabas; fechas en español; búsqueda con más resultados; página del canal con «Suscribirse»; comentar con emojis; y aviso para activar tu historial."
 }
